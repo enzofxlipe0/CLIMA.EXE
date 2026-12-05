@@ -1,0 +1,8 @@
+
+# CLIMA.EXE - Dependências
+
+# Interface gráfica
+pygame>=2.6.1
+
+# Integração com Discord
+discord.py>=2.5.0
